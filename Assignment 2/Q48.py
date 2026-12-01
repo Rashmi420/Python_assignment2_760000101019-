@@ -1,0 +1,5 @@
+# Demonstrate else clause of a for loop
+for i in range(1, 6):
+    print(i)
+else:
+    print("For loop completed successfully.")
